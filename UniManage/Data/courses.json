@@ -1,0 +1,34 @@
+[
+  {
+    "CourseId": "004",
+    "CourseName": "HND in Networking",
+    "LecturerName": "hashini41",
+    "Timeline": "2025-2026",
+    "EnrollmentLimit": 35,
+    "CurrentStudents": 1
+  },
+  {
+    "CourseId": "001",
+    "CourseName": "HND in Computing",
+    "LecturerName": "hashini41",
+    "Timeline": "2024 - 2025",
+    "EnrollmentLimit": 50,
+    "CurrentStudents": 0
+  },
+  {
+    "CourseId": "002",
+    "CourseName": "project management",
+    "LecturerName": "nivan223",
+    "Timeline": "2025-2026",
+    "EnrollmentLimit": 40,
+    "CurrentStudents": 0
+  },
+  {
+    "CourseId": "003",
+    "CourseName": "business analysist",
+    "LecturerName": "Levan44",
+    "Timeline": "2024 - 2025",
+    "EnrollmentLimit": 50,
+    "CurrentStudents": 1
+  }
+]

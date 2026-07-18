@@ -1,0 +1,32 @@
+[
+  {
+    "Email": "sahan22@gmail.com",
+    "Username": "sahan22",
+    "Password": "2462072",
+    "Role": "Student"
+  },
+  {
+    "Email": "hashini41@gmail.com",
+    "Username": "hashini41",
+    "Password": "2002610",
+    "Role": "Lecturer"
+  },
+  {
+    "Email": "menuka99@gmail.com",
+    "Username": "menuka99",
+    "Password": "sr2002",
+    "Role": "Admin"
+  },
+  {
+    "Email": "nivan223@gmail.com",
+    "Username": "nivan223",
+    "Password": "8888889",
+    "Role": "Lecturer"
+  },
+  {
+    "Email": "Levan44@gmail.com",
+    "Username": "Levan44",
+    "Password": "990099",
+    "Role": "Lecturer"
+  }
+]

@@ -1,0 +1,303 @@
+﻿@{
+    ViewData["Title"] = "Home";
+}
+
+<div class="home-container">
+
+    <div class="hero-section">
+
+        <h1>UniManage Portal</h1>
+
+        <p>
+            University Course Management System for Students,
+            Lecturers, and Administrators
+        </p>
+
+    </div>
+
+    <div class="main-card">
+
+        <div class="form-section">
+
+            <div class="register-box">
+
+                <h2>Register</h2>
+
+                <form method="post" action="/Account/Register">
+
+                    <input type="email"
+                           name="email"
+                           placeholder="University Email"
+                           required />
+
+                    <input type="text"
+                           name="username"
+                           placeholder="Username"
+                           required />
+
+                    <input type="password"
+                           name="password"
+                           placeholder="Password"
+                           required />
+
+                    <select name="role" required>
+
+                        <option value="">Select Role</option>
+
+                        <option value="Student">Student</option>
+
+                        <option value="Lecturer">Lecturer</option>
+
+                        <option value="Admin">Administrator</option>
+
+                    </select>
+
+                    <button type="submit">
+                        Register
+                    </button>
+
+                </form>
+
+            </div>
+
+            <div class="login-box">
+
+                <h2>Login</h2>
+
+                <form method="post" action="/Account/Login">
+
+                    <input type="text"
+                           name="username"
+                           placeholder="Username"
+                           required />
+
+                    <input type="password"
+                           name="password"
+                           placeholder="Password"
+                           required />
+
+                    <button type="submit">
+                        Login
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+        <div class="info-section">
+
+            <h2>Welcome to UniManage</h2>
+
+            <p>
+                UniManage is a centralized university management platform
+                developed to support academic operations including
+                course management, enrollments, assignment submissions,
+                grading, communication, and reporting.
+            </p>
+
+            <div class="features">
+
+                <div class="feature-card">
+
+                    <h3>Students</h3>
+
+                    <p>
+                        Enroll in courses, submit assignments,
+                        view grades, and communicate with lecturers.
+                    </p>
+
+                </div>
+
+                <div class="feature-card">
+
+                    <h3>Lecturers</h3>
+
+                    <p>
+                        Manage teaching materials, assignments,
+                        grading, and student communication.
+                    </p>
+
+                </div>
+
+                <div class="feature-card">
+
+                    <h3>Administrators</h3>
+
+                    <p>
+                        Control courses, monitor enrollments,
+                        system usage, and generate reports.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+
+        <div class="footer-content">
+
+            <h3>UniManage System</h3>
+
+            <p>
+                Advanced Application Development Coursework Project
+            </p>
+
+            <p>
+                Faculty of Computing | University Management Platform
+            </p>
+
+            <p>
+                © 2026 UniManage. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+</div>
+
+<style>
+
+    body {
+        margin: 0;
+        padding: 0;
+        background-color: #f4f6f9;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .home-container {
+        width: 100%;
+    }
+
+    .hero-section {
+        background: linear-gradient(135deg, #002b5c, #7b1113);
+        color: white;
+        text-align: center;
+        padding: 70px 20px;
+    }
+
+        .hero-section h1 {
+            font-size: 55px;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+
+        .hero-section p {
+            font-size: 20px;
+            max-width: 800px;
+            margin: auto;
+        }
+
+    .main-card {
+        width: 90%;
+        max-width: 1300px;
+        margin: -50px auto 40px auto;
+        background: white;
+        border-radius: 15px;
+        box-shadow: 0px 0px 20px rgba(0,0,0,0.15);
+        display: flex;
+        overflow: hidden;
+    }
+
+    .form-section {
+        width: 35%;
+        background: #f8f9fc;
+        padding: 40px;
+        border-right: 3px solid #002b5c;
+    }
+
+    .register-box,
+    .login-box {
+        margin-bottom: 50px;
+    }
+
+    .form-section h2 {
+        color: #002b5c;
+        margin-bottom: 25px;
+        border-left: 6px solid #7b1113;
+        padding-left: 12px;
+    }
+
+    .form-section input,
+    .form-section select {
+        width: 100%;
+        padding: 12px;
+        margin-bottom: 15px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        font-size: 15px;
+    }
+
+    .form-section button {
+        width: 100%;
+        background: #002b5c;
+        color: white;
+        padding: 12px;
+        border: none;
+        border-radius: 5px;
+        font-size: 16px;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+        .form-section button:hover {
+            background: #7b1113;
+            cursor: pointer;
+        }
+
+    .info-section {
+        width: 65%;
+        padding: 50px;
+    }
+
+        .info-section h2 {
+            color: #002b5c;
+            margin-bottom: 20px;
+            font-size: 35px;
+        }
+
+        .info-section p {
+            font-size: 17px;
+            line-height: 1.8;
+            color: #333;
+        }
+
+    .features {
+        margin-top: 40px;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+
+    .feature-card {
+        background: #f8f9fc;
+        border-top: 5px solid #7b1113;
+        padding: 25px;
+        border-radius: 10px;
+        box-shadow: 0px 0px 10px rgba(0,0,0,0.08);
+    }
+
+        .feature-card h3 {
+            color: #002b5c;
+            margin-bottom: 15px;
+        }
+
+    footer {
+        background: #111;
+        color: white;
+        padding: 30px;
+        text-align: center;
+    }
+
+    .footer-content p {
+        margin: 8px 0;
+        color: #ccc;
+    }
+
+</style>
